@@ -1,5 +1,12 @@
 # Agent instructions
 
+## Repository status
+
+`guidelines-and-setup` stores personal reference guides (`git-commit-guidelines.md`, `k8s-homelab-setup.md`, `talos-setup-m4-mac-mini.md`).
+
+- Follow `git-commit-guidelines.md` when drafting commit messages if relevant.
+- **Live homelab source of truth:** For current cluster configuration, kubeconfig paths, and VM inventory, consult `homelab-infrastructure/README.md` and `homelab-harness/homelab/README.md` rather than treating these setup notes as live state.
+
 <!-- portable-secret-safety:start -->
 ## Credential and diagnostic safety
 
